@@ -1,0 +1,9 @@
+{
+  "name": "vscode-remote-try-python-checkly",
+  "private": true,
+  "devDependencies": {
+    "checkly": "8.16.0",
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.7.0"
+  }
+}
